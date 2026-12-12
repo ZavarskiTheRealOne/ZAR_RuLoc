@@ -1,0 +1,13 @@
+Glossary:
+
+Civilian - Гражданский #the word "житель" (dweller) is not only a mistranslation but also doesn't fit the context. it's a zombie outbreak defense simulator, hence the word "гражданский" fits better
+Officer - Стрелок #the russian word "офицер" is an army rank, and we need some general descriptor of people shooting zombies by themselves, hence the word "стрелок" (shooter)
+Safezone / Safe zone - Зона карантина #"безопасная зона" works, but this is a zombie game, so "зона карантина" (quarantine zone) fits the context better
+Unit - Боевая единица / БЕ #the anglicized word "юнит" is commonly used ONLY in gaming slang, the localization usually resorts to adaptations. The suggestion can be translated as "combat unit", it is an actual term that is used in the military. Also provided a shortening so the text can fit
+Gun - Боевая единица / БЕ #yes, the same as "unit", but they basically mean the same thing. The guns are what fires from the unit, but they're not a separate entity in and of itself, they're just a... redundant term???
+Skill Points / SP - Очки снаряжения / ОС #since most of the skills are in the "LOADOUT" tab anyway, it somewhat makes sense to call them "Loadout Points"
+
+Open ground - Открытая местность #the term "открытая земля" either refers to newly discovered land or farm soil that is not covered by snow or ice, not ground available for building
+
+Mouse button - Кнопка мыши #in some entries it was translated as just "кнопка" (button). it doesn't specify mouse, hence the option
+click - КМ (shrtn "кнопка мыши") #e.g. Right click → ПКМ. Using anglicized "клик" or Russian "щелчок" is weird, hence the replacement with "кнопка мыши" (mouse button)
